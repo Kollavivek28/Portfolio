@@ -1,7 +1,6 @@
 import { motion, useReducedMotion } from 'framer-motion';
 
 const skills = [
-  { name: 'Java', category: 'Backend' },
   { name: 'Python', category: 'Backend' },
   { name: 'JavaScript', category: 'Frontend' },
   { name: 'React.js', category: 'Frontend' },
@@ -15,6 +14,9 @@ const skills = [
   { name: 'CI/CD', category: 'DevOps' },
    { name: 'Django', category: 'Backend' },
    { name: 'Linux', category: 'Os' },
+   { name: 'Redis', category: 'DataBase' },
+   { name: 'Docker', category: 'Containerzation'},
+   { name: 'Github', category: 'Version control' },
 ];
 
 export default function Skills() {
