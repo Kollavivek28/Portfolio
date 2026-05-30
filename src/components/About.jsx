@@ -20,7 +20,7 @@ export default function About() {
             </p>
             <p>
               With specialized experience in <span className="text-accent font-semibold">full-stack development</span> and <span className="text-primary font-semibold">cloud architecture</span>, 
-              I've successfully designed and deployed systems that handle real-world traffic using AWS and the MERN ecosystem.
+              I've successfully designed and deployed systems that handle real-world traffic using AWS and the Full stack ecosystem.
             </p>
             <p>
               I thrive at the intersection of performance optimization and user experience, 
