@@ -45,7 +45,7 @@ export default function Hero() {
           transition={{ duration: 0.8, delay: 0.2, ease: 'easeOut' }}
         >
           Crafting scalable cloud systems and exceptional web experiences 
-          with the MERN stack and AWS architecture.
+          with the FULL stack and AWS architecture.
         </motion.p>
 
         <motion.div 
