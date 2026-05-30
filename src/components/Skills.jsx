@@ -13,6 +13,8 @@ const skills = [
   { name: 'MongoDB', category: 'Database' },
   { name: 'MySQL', category: 'Database' },
   { name: 'CI/CD', category: 'DevOps' },
+   { name: 'Django', category: 'Backend' },
+   { name: 'Linux', category: 'Os' },
 ];
 
 export default function Skills() {
