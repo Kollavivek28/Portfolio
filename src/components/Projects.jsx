@@ -2,26 +2,100 @@ import { motion, useReducedMotion } from 'framer-motion';
 
 const projects = [
   {
-    title: 'Full-stack E-commerce Platform',
-    description: 'A scalable e-commerce platform with authentication, order management, and optimized backend APIs.',
+    title: 'Multi-Tenant SaaS Analytics Dashboard',
+    description:
+      'A scalable multi-tenant SaaS analytics platform built with Next.js 14, Prisma, PostgreSQL, and React Server Components.',
     features: [
-      'Authentication and order management system',
-      'Optimized backend APIs for faster performance',
-      'Designed scalable architecture',
+      'Path-based multi-tenancy with secure tenant isolation',
+      'Role-based access control using NextAuth.js',
+      'Interactive real-time analytics with streaming UI and parallel routing',
     ],
-    tech: ['React', 'Node.js', 'MongoDB', 'AWS'],
+    tech: [
+      'Next.js 14',
+      'React',
+      'TypeScript',
+      'PostgreSQL',
+      'Prisma',
+      'Tailwind CSS',
+      'Docker',
+    ],
     accent: 'primary',
   },
   {
-    title: 'Email Processing System',
-    description: 'Processes and organizes 200+ emails daily via external APIs, improving workflow management.',
+    title: 'CQRS & Event-Driven Analytics System',
+    description:
+      'An event-driven analytics platform implementing CQRS, transactional outbox, and distributed messaging patterns.',
     features: [
-      'Handles 200+ emails via external APIs',
-      'Implements efficient sorting and organization',
-      'Improves email workflow management',
+      'CQRS architecture separating read and write operations',
+      'Transactional outbox pattern with RabbitMQ',
+      'Read-optimized analytics API powered by materialized views',
     ],
-    tech: ['MERN', 'APIs'],
+    tech: [
+      'Node.js',
+      'PostgreSQL',
+      'RabbitMQ',
+      'Docker',
+      'Kafka',
+      'Java',
+      'Go',
+      'Python',
+    ],
     accent: 'accent',
+  },
+  {
+    title: 'Redis-Powered Real-Time Game Leaderboard',
+    description:
+      'A high-performance leaderboard system delivering real-time ranking updates with Redis and Server-Sent Events.',
+    features: [
+      'Atomic ranking updates using Redis Sorted Sets',
+      'Low-latency event streaming with Redis Pub/Sub',
+      'Secure REST APIs with Dockerized deployment',
+    ],
+    tech: [
+      'Node.js',
+      'Redis',
+      'Express.js',
+      'Docker',
+      'FastAPI',
+      'Python',
+    ],
+    accent: 'primary',
+  },
+  {
+    title: 'Real-Time File Monitoring Dashboard',
+    description:
+      'A dashboard that monitors FTP file system changes and streams updates instantly to connected clients.',
+    features: [
+      'Real-time file change detection using Socket.IO',
+      'Snapshot diffing algorithm for tracking updates',
+      'Hierarchical tree-view dashboard with live synchronization',
+    ],
+    tech: [
+      'Next.js',
+      'React',
+      'TypeScript',
+      'Socket.IO',
+      'Docker',
+      'Jest',
+    ],
+    accent: 'accent',
+  },
+  {
+    title: 'Collaborative Document Store',
+    description:
+      'A collaborative document management system with conflict resolution, schema evolution, and full-text search.',
+    features: [
+      'Optimistic concurrency control for conflict-free editing',
+      'Automated schema migration and evolution workflows',
+      'Advanced full-text search and analytics with MongoDB aggregation',
+    ],
+    tech: [
+      'Node.js',
+      'Express.js',
+      'MongoDB',
+      'Docker',
+    ],
+    accent: 'primary',
   },
 ];
 
